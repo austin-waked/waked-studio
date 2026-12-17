@@ -1,36 +1,26 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# WAKED® Studio — Official Agency Website
 
-## Getting Started
+Full-stack bilingual (**English LTR + Arabic RTL**) Next.js website for **WAKED® Studio** (Creative, E-Commerce, Commercial VFX & AI Solutions), built to deploy cleanly on **Vercel**.
 
-First, run the development server:
+## Quick Editing Guide
+
+- **Contact Info, WhatsApp, Cal.com & Socials**: Edit `src/data/site.ts`
+- **Portfolio Projects & Case Studies**: Edit `src/data/projects.ts` (drop new images into `public/images/`)
+- **All English & Arabic Copy**: Edit `src/data/translations.ts`
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deploying to Vercel
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push this repository to GitHub.
+2. Import the repository at [vercel.com/new](https://vercel.com/new).
+3. Optional Environment Variables in Vercel:
+   - `NEXT_PUBLIC_SITE_URL`: Your custom domain (e.g. `https://wakedstudio.com`) for OpenGraph previews.
+   - `RESEND_API_KEY`: Enables instant email notifications to `austinwaked@gmail.com` whenever someone submits the Contact Brief form.
+   - `CONTACT_WEBHOOK_URL`: Optional n8n / Make / Telegram / Slack webhook URL for instant lead alerts.
+4. Connect your custom domain under **Project Settings → Domains**.
